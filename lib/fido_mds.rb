@@ -2,40 +2,15 @@
 
 require 'json'
 require_relative 'fido_mds/version'
+require_relative 'fido_mds/community_item'
+require_relative 'fido_mds/official_item'
 
 module FidoMds
-  class Error < StandardError; end
-
-  class CommunityItem
-    attr_accessor :aaguid, :name, :icon_light, :icon_dark
-
-    def initialize(aaguid, attrs = {})
-      @aaguid = aaguid
-      @name = attrs['name']
-      @icon_light = attrs['icon_light']
-      @icon_dark = attrs['icon_dark']
-    end
-
-    def icon(mode = :light)
-      mode == :light ? @icon_light : @icon_dark
-    end
-  end
-
-  class OfficialItem
-    attr_accessor :aaguid, :friendly_names, :icon
-
-    def initialize(aaguid, attrs = {})
-      @aaguid = aaguid
-      @friendly_names = attrs['friendlyNames']
-      @icon = attrs['icon']
-    end
-
-    def name(locale = 'en-US')
-      @friendly_names[locale]
-    end
-  end
-
   class << self
+    def load
+      official_list && community_list
+    end
+
     def find(aaguid)
       official_list[aaguid] || community_list[aaguid]
     end
