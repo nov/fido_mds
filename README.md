@@ -39,11 +39,15 @@ item = FidoMds.find(aaguid)
 
 item.name # => Apple Passwords
 item.name('en-US') # => Apple Passwords
-item.name('ja-JP') # => Apple Passwords (not so many items support multi-locale names)
+item.name('ja-JP') # => Apple Passwords (when no name for the given locale, en-US name would be returned)
 
 item.icon # => data:image/svg+xml;...
-item.icon(:dark) # => data:image/svg+xml;...
+item.icon(:dark) # => data:image/svg+xml;... (can be `nil`)
 item.icon(:light) # => data:image/svg+xml;...
+
+item.provider_icon # => data:image/svg+xml;... (`nil` on community list items)
+item.provider_icon(:dark) # => data:image/svg+xml;... (`nil` on community list items)
+item.provider_icon(:light) # => data:image/svg+xml;... (`nil` on community list items)
 ```
 
 ## Update Source Metadata
