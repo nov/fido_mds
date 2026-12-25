@@ -7,7 +7,7 @@ require_relative 'fido_mds/official_item'
 
 module FidoMds
   class << self
-    def load
+    def preload
       official_list && community_list
     end
 
