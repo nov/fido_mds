@@ -2,7 +2,12 @@
 
 FIDO Metadata Service w/ Community List Fallback
 
-Since [the community list](https://github.com/passkeydeveloper/passkey-authenticator-aaguids) is deprecated, this gem follows its [migration guidance](https://github.com/passkeydeveloper/passkey-authenticator-aaguids/wiki/RP-Fallback) and handle official FIDO MDS list ([c-mds.fidoalliance.org](https://c-mds.fidoalliance.org)) as primary source and deprecated community list as fallback.
+Since [the community list](https://github.com/passkeydeveloper/passkey-authenticator-aaguids) is deprecated, this gem follows its [migration guidance](https://github.com/passkeydeveloper/passkey-authenticator-aaguids/wiki/RP-Fallback) and handle official FIDO Metadata Convenience Service ([c-mds.fidoalliance.org](https://c-mds.fidoalliance.org)) as primary source and deprecated community list as fallback.
+
+ref.)
+- [FIDO Alliance Metadata Service](https://fidoalliance.org/metadata/)
+- [FIDO Metadata Convenience Service](https://c-mds.fidoalliance.org)
+- [deprecated community list](https://github.com/passkeydeveloper/passkey-authenticator-aaguids)
 
 ## Installation
 
