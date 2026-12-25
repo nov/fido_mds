@@ -2,6 +2,7 @@
 
 require 'json'
 require_relative 'fido_mds/version'
+require_relative 'fido_mds/base_item'
 require_relative 'fido_mds/community_item'
 require_relative 'fido_mds/official_item'
 
