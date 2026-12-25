@@ -26,9 +26,24 @@ gem install fido_mds
 ## Usage
 
 ```ruby
+# (optional) preload all data (approx. 7.5MB for community list, 4.8MB for official list)
+FidoMds.preload
+
+
 aaguid = 'fbfc3007-154e-4ecc-8c0b-6e020557d7bd'
+
 item = FidoMds.find(aaguid)
+# => `FidoMds::OfficialItem` when registered in FIDO MDS
+# => `FidoMds::CommunityItem` when registered in community list as fallback
+# => `nil` when nothing registered in both registries.
+
 item.name # => Apple Passwords
+item.name('en-US') # => Apple Passwords
+item.name('ja-JP') # => Apple Passwords (not so many items support multi-locale names)
+
+item.icon # => data:image/svg+xml;...
+item.icon(:dark) # => data:image/svg+xml;...
+item.icon(:light) # => data:image/svg+xml;...
 ```
 
 ## Update Source Metadata

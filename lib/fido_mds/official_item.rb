@@ -1,5 +1,7 @@
 module FidoMds
   class OfficialItem
+    DEFAULT_LOCALE = 'en-US'
+
     attr_accessor :aaguid, :friendly_names, :icon
 
     def initialize(aaguid, attrs = {})
@@ -8,8 +10,12 @@ module FidoMds
       @icon = attrs['icon']
     end
 
-    def name(locale = 'en-US')
-      @friendly_names[locale]
+    def icon(_ = nil)
+      @icon
+    end
+
+    def name(locale = DEFAULT_LOCALE)
+      @friendly_names[locale] || @friendly_names[DEFAULT_LOCALE]
     end
   end
 end
