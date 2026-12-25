@@ -15,6 +15,7 @@ module FidoMds
       official_list[aaguid] || community_list[aaguid]
     end
 
+    # NOTE: from 'https://github.com/passkeydeveloper/passkey-authenticator-aaguids'
     def community_list
       @community_list ||= begin
         source_list = JSON.parse File.read(__dir__ + '/../data/combined_aaguid.json')
@@ -24,6 +25,7 @@ module FidoMds
       end
     end
 
+    # NOTE: from 'https://c-mds.fidoalliance.org'
     def official_list
       @official_list ||= begin
         source_list = JSON.parse File.read(__dir__ + '/../data/convenience-metadata.json')
