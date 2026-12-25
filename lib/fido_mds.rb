@@ -37,7 +37,7 @@ module FidoMds
 
   class << self
     def find(aaguid)
-
+      official_list[aaguid] || community_list[aaguid]
     end
 
     def community_list
