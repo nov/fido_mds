@@ -2,6 +2,8 @@
 
 FIDO Metadata Service w/ Community List Fallback
 
+Since [the community list](https://github.com/passkeydeveloper/passkey-authenticator-aaguids) is deprecated, this gem follows [migration guidance](https://github.com/passkeydeveloper/passkey-authenticator-aaguids/wiki/RP-Fallback).
+
 ## Installation
 
 Install the gem and add to the application's Gemfile by executing:
@@ -26,7 +28,7 @@ item.name # => Apple Passwords
 
 ## Update Source Metadata
 
-Download metadata from "https://c-mds.fidoalliance.org" and update `data/convenience-metadata.json`.
+Download metadata from https://c-mds.fidoalliance.org and update `data/convenience-metadata.json`.
 
 ## Development
 
