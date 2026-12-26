@@ -18,6 +18,9 @@ RSpec.describe FidoMds::OfficialItem do
   end
 
   its(:name) { is_expected.to be_a String }
+  its(:name) { is_expected.to eq subject.name('en-US') }
+  it { expect(subject.name('en-US')).to be_a String }
+  it { expect(subject.icon('ja-JP')).to be_a String }
   its(:icon) { is_expected.to be_a String }
   its(:icon) { is_expected.to eq subject.icon(:light) }
   it { expect(subject.icon(:light)).to be_a String }
