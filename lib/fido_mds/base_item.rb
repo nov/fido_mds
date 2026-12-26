@@ -1,3 +1,5 @@
+# frozen_string_literal: true
+
 module FidoMds
   class BaseItem
     DEFAULT_LOCALE = 'en-US'

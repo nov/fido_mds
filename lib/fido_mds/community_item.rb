@@ -1,3 +1,5 @@
+# frozen_string_literal: true
+
 module FidoMds
   class CommunityItem < BaseItem
     attr_accessor :name, :icon_light, :icon_dark
