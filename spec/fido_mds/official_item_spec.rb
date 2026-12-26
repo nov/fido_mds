@@ -17,6 +17,7 @@ RSpec.describe FidoMds::OfficialItem do
     }
   end
 
+  its(:aaguid) { is_expected.to eq 'aaguid' }
   its(:name) { is_expected.to be_a String }
   its(:name) { is_expected.to eq subject.name('en-US') }
   it { expect(subject.name('en-US')).to be_a String }
