@@ -5,7 +5,7 @@ module FidoMds
     DEFAULT_LOCALE = 'en-US'
     DEFAULT_ICON_MODE = :light
 
-    attr_accessor :aaguid
+    attr_reader :aaguid
 
     def initialize(aaguid)
       @aaguid = aaguid
