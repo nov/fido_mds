@@ -17,10 +17,13 @@ jobs:
     strategy:
       matrix:
         ruby:
-          - '4.0.7'
+          - '3.3'
+          - '3.4'
+          - '4.0'
+          - '4.1'
 
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         with:
           persist-credentials: false
       - name: Set up Ruby
