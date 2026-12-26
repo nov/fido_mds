@@ -7,13 +7,13 @@ RSpec.describe FidoMds::OfficialItem do
 
   let(:attrs) do
     {
-      'friendlyNames' =>  {
-        'en-US' => "Official Item"
+      'friendlyNames' => {
+        'en-US' => 'Official Item'
       },
-      'icon' => "data:image/svg+xml;...",
-      'iconDark' => "data:image/svg+xml;...",
-      'providerLogoLight' => "data:image/svg+xml;...",
-      'providerLogoDark' => "data:image/svg+xml;..."
+      'icon' => 'data:image/svg+xml;...',
+      'iconDark' => 'data:image/svg+xml;...',
+      'providerLogoLight' => 'data:image/svg+xml;...',
+      'providerLogoDark' => 'data:image/svg+xml;...'
     }
   end
 

@@ -9,7 +9,7 @@ RSpec.describe FidoMds::CommunityItem do
     {
       'name' => 'Community Item',
       'icon_light' => 'icon_path',
-      'icon_dark' => 'icon_path',
+      'icon_dark' => 'icon_path'
     }
   end
 

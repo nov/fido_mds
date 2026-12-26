@@ -19,7 +19,7 @@ module FidoMds
     # NOTE: from 'https://github.com/passkeydeveloper/passkey-authenticator-aaguids'
     def community_list
       @community_list ||= begin
-        source_list = JSON.parse File.read(__dir__ + '/../data/combined_aaguid.json')
+        source_list = JSON.parse File.read("#{__dir__}/../data/combined_aaguid.json")
         source_list.each_with_object({}) do |(aaguid, attributes), list|
           list[aaguid] = CommunityItem.new(aaguid, attributes)
         end
@@ -29,8 +29,8 @@ module FidoMds
     # NOTE: from 'https://c-mds.fidoalliance.org'
     def official_list
       @official_list ||= begin
-        source_list = JSON.parse File.read(__dir__ + '/../data/convenience-metadata.json')
-        source_list.select do |aaguid, attributes|
+        source_list = JSON.parse File.read("#{__dir__}/../data/convenience-metadata.json")
+        source_list.select do |_aaguid, attributes|
           attributes.is_a?(Hash)
         end.each_with_object({}) do |(aaguid, attributes), list|
           list[aaguid] = OfficialItem.new(aaguid, attributes)
