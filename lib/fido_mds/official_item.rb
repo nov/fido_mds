@@ -2,8 +2,6 @@
 
 module FidoMds
   class OfficialItem < BaseItem
-    attr_accessor :friendly_names, :icon, :icon_dark, :provider_logo_light, :provider_logo_dark
-
     def initialize(aaguid, attrs = {})
       super aaguid
       @friendly_names = attrs['friendlyNames']

@@ -2,8 +2,6 @@
 
 module FidoMds
   class CommunityItem < BaseItem
-    attr_accessor :name, :icon_light, :icon_dark
-
     def initialize(aaguid, attrs = {})
       super aaguid
       @name = attrs['name']
