@@ -8,8 +8,8 @@ Gem::Specification.new do |spec|
   spec.authors = ['nov']
   spec.email = ['nov@matake.jp']
 
-  spec.summary = 'FIDO Metadata Service w/ Community List Fallback'
-  spec.description = 'FIDO Metadata Service w/ Community List Fallback'
+  spec.summary = 'Passkey Metadata from FIDO Metadata Service & Community List'
+  spec.description = 'Providing FIDO Authenticator (a.k.a Passkey) names, icons and provider logos from FIDO Metadata Service, and also from Community List as fallback.'
   spec.homepage = 'https://github.com/nov/fido_mds'
   spec.license = 'MIT'
   spec.required_ruby_version = '>= 3.2.0'
