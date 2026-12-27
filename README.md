@@ -42,7 +42,7 @@ item.icon # => "data:image/svg+xml;..." or `nil`
 item.icon(:dark) # => "data:image/svg+xml;..." or `nil`
 item.icon(:light) # => "data:image/svg+xml;..." or `nil`
 
-# Authenticato Provider Logo
+# Authenticator Provider Logo
 item.provider_logo # => "data:image/svg+xml;..." or `nil`
 item.provider_logo(:dark) # => "data:image/svg+xml;..." or `nil`
 item.provider_logo(:light) # => "data:image/svg+xml;..." or `nil`
