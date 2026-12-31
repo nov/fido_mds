@@ -1,5 +1,11 @@
 # frozen_string_literal: true
 
+require 'simplecov'
+
+SimpleCov.start do
+  skip 'spec'
+end
+
 require 'fido_mds'
 require 'rspec/its'
 
